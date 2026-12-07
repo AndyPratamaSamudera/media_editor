@@ -1,0 +1,12 @@
+node_modules
+dist
+public/pdfjs
+public/tesseract
+test-results
+*.log
+.DS_Store
+
+# Local settings, never commit or deploy
+.env
+.env.*
+!.env.example
